@@ -140,4 +140,26 @@ a:hover {
     color: #FF8FAB;
 }
 
+section {
+    margin-bottom: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+nav a {
+    padding: 6px 14px;
+    border: 1px solid #2a2835;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+nav a:hover {
+    background-color: #ffd166;
+    color: #1b1a23;
+}
 
